@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-light: #A594F9;
+  --color-primary-dark: #5E548E;
+  --color-primary-darker: #22223B;
+  --color-accent-purple: #A594F9;
+  --color-accent-gray: #9A8C98;
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #22223B 0%, #5E548E 50%, #A594F9 100%);
+}
+
+.bg-gradient-accent {
+  background: linear-gradient(135deg, #A594F9 0%, #5E548E 100%);
+}
+
+.bg-gradient-light {
+  background: linear-gradient(to right, #A594F9/10, #5E548E/10);
+}
+
+.bg-gradient-dark {
+  background: linear-gradient(to right, #5E548E/5, #5E548E/10);
+}
